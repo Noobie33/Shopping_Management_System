@@ -1,0 +1,5 @@
+103,Mr.genius,genius@aiub.edu,01726485694,Male,20,mirpur-14,0,Platinum
+104,Ms.super genius,superGenius@aiub.edu,01826485694,Female,21,mirpur-13,10,Gold
+1997,Mr.Briliant,briliant@aiub.edu,01993403762,Male,30,mirpur-1,0,Silver
+1110,Mr.titpo,titpo@aiub.edu,017658900667,Male,23,Mirput-10,0,Gold
+

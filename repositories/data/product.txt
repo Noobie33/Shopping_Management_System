@@ -1,0 +1,5 @@
+T-Shirt,Apparel,1999,100,100% Cotton | various sizes and colors
+Jeans,Apparel,4999,50,Slim fit | various sizes and washes
+Sneakers,Footwear,7999,200,Comfortable running shoes | various sizes and colors
+Jacket,Apparel,9999,30,Waterproof and windproof | various sizes and colors
+Hat,Accessories,1599,150,Baseball cap | one size fits all
